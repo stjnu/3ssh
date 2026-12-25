@@ -1,0 +1,12 @@
+name: "Feature request / 功能建议"
+description: "Suggest a workflow improvement / 建议改进工作流程"
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Remove credentials and server details. 请勿提交凭据、服务器信息或漏洞细节。"
+  - type: textarea
+    id: details
+    attributes:
+      label: "What are you trying to do and what would help? / 使用场景及改进建议"
+    validations:
+      required: true

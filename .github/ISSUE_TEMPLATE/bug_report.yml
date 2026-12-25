@@ -1,0 +1,12 @@
+name: "Bug report / 问题反馈"
+description: "Describe a reproducible problem / 描述可复现的问题"
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Remove credentials and server details. 请勿提交凭据、服务器信息或漏洞细节。"
+  - type: textarea
+    id: details
+    attributes:
+      label: "Version, Windows build, steps, expected and actual behavior / 版本、系统、复现步骤、预期及实际结果"
+    validations:
+      required: true
