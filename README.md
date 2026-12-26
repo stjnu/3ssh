@@ -10,9 +10,9 @@ Keep your local folder, remote files and SSH terminals side by side. Each site h
 
 ## Download for Windows 11 x64
 
-[**Full edition · 70.9 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.0/3SSH-0.1.0-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.0/3SSH-0.1.0-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.0/SHA256SUMS.txt)
+[**Full edition · 70.9 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.1/3SSH-0.1.1-win-x64-full.zip) · [Slim edition · 4.4 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.1/3SSH-0.1.1-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.1/SHA256SUMS.txt)
 
-**v0.1.0 · Build 42** — Choose Full for a self-contained download. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
+**v0.1.1 · Build 43** — Choose Full for a self-contained download. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
 
 [Set up your first site](docs/en/README.md) · [Release notes](CHANGELOG.md)
 
