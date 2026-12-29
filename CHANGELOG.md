@@ -1,5 +1,25 @@
 # 3SSH releases
 
+## [0.1.2](https://github.com/stjnu/3ssh/releases/tag/v0.1.2) · Build 45
+
+### English
+
+- Narrow windows now use a compact layout for smaller screens such as 1024 × 768. Each file fits on one line, and the transfer queue collapses when empty and idle. Widen the window to restore the regular layout.
+- Hold the left mouse button and drag up or down to select a range in either file pane or the Changes list. Drag back to shrink the selection. You can still drag files across panes to transfer them.
+- Upload and download previews highlight matching filenames when file sizes or modification times differ. The ≠ symbol marks each difference. Hover to compare exact byte counts and timestamps.
+- Choose “Compare contents” in the upload preview for Folders or Changes to keep only new folders and new or changed files. For files of the same size, 3SSH reads the remote file over SFTP and compares SHA-256 hashes. Review the results and confirm before uploading.
+- Enhanced vi is on by default for new and existing sites. In compatible shells such as Bash and Zsh, vi uses vim or vim.tiny with line numbers, a mode indicator and arrow key support in Insert mode. It skips vimrc and plugins to avoid E1187 when defaults.vim is missing. Run vim directly for your usual settings, or turn the option off per site.
+- The workspace status bar now shows the version and build number. Hover over the version to see the processor architecture.
+
+### 简体中文
+
+- 窗口较窄时自动切换到紧凑布局，适合 1024×768 等小屏幕。文件列表每行显示一项。清除已结束的任务后，空队列会自动收起。拉宽窗口后恢复常规布局。
+- 本地、远程和增量文件列表支持按住鼠标左键上下拖选，往回拖可缩小选区。横向拖到另一栏仍可传输文件。
+- 上传和下载预览会高亮大小或修改时间不同的同名文件，并在差异项旁标注「≠」。悬停可对照双方的精确字节数和修改时间。
+- 在目录或增量上传预览中点「比较内容，仅传差异」，只保留新增目录、新文件和内容不同的文件。同名文件大小相同时，3SSH 通过 SFTP 读取远程文件并比较双方的 SHA-256。核对结果后再确认上传。
+- 新建和已有站点默认开启「增强 vi」。在 Bash、Zsh 等兼容 Shell 中，vi 优先调用 vim，其次调用 vim.tiny，显示行号和模式提示，插入时可用方向键。增强模式跳过 vimrc 和插件，避免缺少 defaults.vim 时出现 E1187。直接运行 vim 可沿用原配置，也可按站点关闭增强功能。
+- 工作区底部状态栏显示版本号和构建号，鼠标悬停可查看处理器架构。
+
 ## [0.1.1](https://github.com/stjnu/3ssh/releases/tag/v0.1.1) · Build 43
 
 ### English

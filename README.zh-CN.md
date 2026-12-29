@@ -10,9 +10,9 @@
 
 ## 下载 Windows 11 x64 版
 
-[**完整版 · 70.9 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.1/3SSH-0.1.1-win-x64-full.zip) · [精简版 · 4.4 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.1/3SSH-0.1.1-win-x64-slim.zip) · [SHA-256 校验值](https://github.com/stjnu/3ssh/releases/download/v0.1.1/SHA256SUMS.txt)
+[**完整版 · 70.9 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.2/3SSH-0.1.2-win-x64-full.zip) · [精简版 · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.2/3SSH-0.1.2-win-x64-slim.zip) · [SHA-256 校验值](https://github.com/stjnu/3ssh/releases/download/v0.1.2/SHA256SUMS.txt)
 
-**0.1.1 · Build 43**。首次使用推荐完整版，自带运行时。已安装 [.NET 10 桌面运行时 x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 的电脑可选精简版。两个版本功能相同，解压后运行 **3SSH.exe**。
+**0.1.2 · Build 45**。首次使用推荐完整版，自带运行时。已安装 [.NET 10 桌面运行时 x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 的电脑可选精简版。两个版本功能相同，解压后运行 **3SSH.exe**。
 
 [使用指南](docs/zh-CN/README.md) · [更新记录](CHANGELOG.md)
 
