@@ -1,5 +1,25 @@
 # 3SSH releases
 
+## [0.1.3](https://github.com/stjnu/3ssh/releases/tag/v0.1.3) · Build 46
+
+### English
+
+- In the shell, drag to select text and release the left mouse button to copy it. Right-click to paste. If a remote program handles mouse clicks, hold Shift while selecting or right-clicking.
+- Use Ctrl+Insert to copy and Shift+Insert to paste. Ctrl+Shift+C and Ctrl+Shift+V still work, and Ctrl+C still goes to the remote program. All paste methods ask for confirmation if the text contains line breaks or control characters other than tabs.
+- To paste code into Vim, press i to enter Insert mode, then right-click or press Shift+Insert. When Vim enables bracketed paste, it can distinguish pasted code from typing and avoid adding extra indentation.
+- Enhanced vi now waits just 100 ms after Esc for a special key sequence, so you can return to Normal mode faster. To keep your server settings, run vim directly or turn off “Enhance vi” under “Paths & deployment” and reconnect.
+- In Changes, use “Invert selection” next to “Select all” to switch the selection across all search results. To upload everything except a few files, select those files first, then invert the selection.
+- The incremental upload preview starts with every file checked. Uncheck files or choose “Invert selection” to update the totals. “Compare contents” and “Show all” preserve your choices. When you confirm, only checked files in the current list enter the queue.
+
+### 简体中文
+
+- Shell 中按住左键拖选文字，松开即复制，点右键粘贴。远程程序接管鼠标时，按住 Shift 再拖选或点右键。
+- 新增 Ctrl+Insert 复制和 Shift+Insert 粘贴，原有的 Ctrl+Shift+C 和 Ctrl+Shift+V 仍可用。Ctrl+C 继续发送给远程程序。无论用哪种方式粘贴，遇到换行或制表符以外的控制字符，3SSH 都会先请你确认。
+- 在 Vim 中粘贴代码时，先按 i 进入插入模式，再点右键或按 Shift+Insert。Vim 启用括号粘贴后，可以区分粘贴和逐字输入，避免重复缩进。
+- 「增强 vi」将 Esc 后识别特殊按键的等待时间缩短至 100 毫秒，更快返回普通模式。要沿用服务器配置，可直接运行 vim，或在「目录与部署」中关闭「增强 vi」后重新连接。
+- 增量模式左下角的「全选」旁新增「反选」，作用于当前全部搜索结果。只想排除几个文件时，先选中它们，再点「反选」即可选中其余文件。
+- 增量上传预览默认勾选所有文件。逐项取消勾选或点击「反选」后，文件数和总大小随之更新。切换「比较内容，仅传差异」和「显示全部」时会保留勾选状态。确认后，只有当前列表中勾选的文件进入队列。
+
 ## [0.1.2](https://github.com/stjnu/3ssh/releases/tag/v0.1.2) · Build 45
 
 ### English

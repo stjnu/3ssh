@@ -10,21 +10,21 @@
 
 ## 下载 Windows 11 x64 版
 
-[**完整版 · 70.9 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.2/3SSH-0.1.2-win-x64-full.zip) · [精简版 · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.2/3SSH-0.1.2-win-x64-slim.zip) · [SHA-256 校验值](https://github.com/stjnu/3ssh/releases/download/v0.1.2/SHA256SUMS.txt)
+[**完整版 · 70.9 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.3/3SSH-0.1.3-win-x64-full.zip) · [精简版 · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.3/3SSH-0.1.3-win-x64-slim.zip) · [SHA-256 校验值](https://github.com/stjnu/3ssh/releases/download/v0.1.3/SHA256SUMS.txt)
 
-**0.1.2 · Build 45**。首次使用推荐完整版，自带运行时。已安装 [.NET 10 桌面运行时 x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 的电脑可选精简版。两个版本功能相同，解压后运行 **3SSH.exe**。
+**0.1.3 · Build 46**。首次使用推荐完整版，自带运行时。已安装 [.NET 10 桌面运行时 x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 的电脑可选精简版。两个版本功能相同，解压后运行 **3SSH.exe**。
 
 [使用指南](docs/zh-CN/README.md) · [更新记录](CHANGELOG.md)
 
 ## 上传时保留目录结构
 
-临时传一个文件，可以直接在远程面板打开目标目录。经常更新同一个项目时，设置本地和远程根目录，使用增量模式按相对路径上传。传输前可以核对目标路径、处理冲突。终端里切换目录不会改变文件面板的位置。
+临时传一个文件，可以直接在远程面板打开目标目录。经常更新同一个项目时，设置本地和远程根目录，使用增量模式按相对路径上传。在增量上传预览中核对路径和冲突，用左下角的「全选」「反选」调整勾选范围。确认后，只有当前列表中勾选的文件进入队列。
 
 ![增量上传](images/incremental-zh-cn.webp)
 
 ## 编辑文件，切回终端验证
 
-在站点内打开文本文件，检查编码和换行符，保存后切回同一站点的 Shell 验证结果。
+在站点内打开文本文件，检查编码和换行符，保存后切回同一站点的 Shell 验证结果。左键拖选文字，松开即复制，点右键粘贴。远端程序接管鼠标时，按住 Shift 再操作。
 
 ![内置编辑器](images/editor-zh-cn.webp)
 
