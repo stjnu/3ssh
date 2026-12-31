@@ -1,5 +1,25 @@
 # 3SSH releases
 
+## [0.1.4](https://github.com/stjnu/3ssh/releases/tag/v0.1.4) · Build 47
+
+### English
+
+- In Changes, enter `*.py *.js -test -backup` to show Python and JavaScript files and skip entire test and backup folders at any depth. Use `-static/js` to exclude just that folder under the local root.
+- Plain words now match folder names. Use `file:README` for a file without an extension, `dir:build.v2` for a folder with a dot, or `text:login` to search anywhere in a relative path.
+- 3SSH remembers the last valid filter for each site and local root. Clear it with × to bring back excluded folders within the same time range. Select files again after changing the filter.
+- Choose “Upload selected…” to check remote destinations in parallel. Watch the file count, failures and elapsed time. Cancel to keep your selection, or retry only the failed checks. Review the preview before confirming the upload.
+- Set “Parallel remote comparisons” under “Connection” for each site. The default query limit is 8, with up to 4 SFTP connections. Parallel upload settings stay the same.
+- The Connecting dialog shows the site, address and progress while 3SSH connects and reads the remote folder. Cancel to return to your sites, or retry in the same dialog if the connection fails.
+
+### 简体中文
+
+- 在增量模式输入 `*.py *.js -test -backup`，只看 Python 和 JavaScript 文件，跳过各级 test 和 backup 目录及其子目录。输入 `-static/js` 可单独排除本地根目录下的 `static/js`。
+- 普通词现在匹配完整目录名。用 `file:README` 查找无扩展名的文件，用 `dir:build.v2` 指定带点的目录。要在相对路径中搜索一段文字，可输入 `text:login`。
+- 每个站点和本地根目录分别记住最近一次有效筛选条件。点 × 清空后，原时间范围内被排除的文件会重新显示。修改筛选条件后，请重新选择文件。
+- 点「上传选中项…」后，3SSH 会并发检查远程目标，显示已完成数、失败数和耗时。取消比较可保留本地选择，遇到错误可只重试失败项。核对预览并确认后才开始上传。
+- 可在站点的「连接设置」中调整「远程比较并发数」。默认查询上限为 8，目前最多同时使用 4 条 SFTP 连接。上传并发设置保持不变。
+- 建立连接和读取远程目录时，「连接中」窗口显示站点名称、地址和进度条。可点「取消」返回站点管理，连接失败时可在原窗口重试。
+
 ## [0.1.3](https://github.com/stjnu/3ssh/releases/tag/v0.1.3) · Build 46
 
 ### English

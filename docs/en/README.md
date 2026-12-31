@@ -1,4 +1,4 @@
-# 3SSH 0.1.3 · Build 46
+# 3SSH 0.1.4 · Build 47
 
 ## First connection
 
@@ -8,7 +8,7 @@
 2. Choose password or private key authentication. For an encrypted key, enter its passphrase. Only enable credential storage on a trusted Windows account.
 3. Under **Paths & deployment**, set **Remote folder** to the initial SFTP folder or leave it blank to use the SFTP home folder. Save and connect. Compare the SHA256 host fingerprint with the server administrator through a trusted channel before accepting it. Stop if it changes unexpectedly.
 
-3SSH opens the workspace only after it connects to SFTP and reads the remote folder. When you reopen a site, it tries the last folder first and falls back to the initial folder if needed. If the connection fails, check the error below the password or passphrase field and retry in the same dialog.
+The **Connecting** dialog shows the site, address and progress while 3SSH connects to SFTP and reads the remote folder. Choose **Cancel** to return to your sites. If the connection fails, check the error and retry in the same dialog. On success, the workspace opens. When you reopen a site, 3SSH tries the last folder first and falls back to the initial folder if needed.
 
 ![Site configuration](../../images/connect-en.webp)
 
@@ -24,10 +24,37 @@ For incremental upload, set both roots. For example, with local root
 
 ## Choose files for an incremental upload
 
-1. Open **Changes** and filter the results by relative path. **Select all** and **Invert selection** at the bottom left apply to all matching files, including rows outside the window. To leave out a few files, select them first and then invert the selection.
-2. Open the upload preview. Every file starts checked. Click a row to review its source and destination. Use its checkbox to include or exclude the file. **Select all** and **Invert selection** at the bottom left apply to the current preview list. The file count, total size and conflict count update as you make changes.
-3. Choose **Compare contents** to see only differences. For same-size files, 3SSH reads the remote file over SFTP to compare SHA-256 hashes. Inverting the selection here leaves hidden files unchanged. **Show all** brings back the full list with your choices intact.
-4. Review any conflicts and confirm. Only checked files in the current list go into the queue. Overwrite and skip decisions apply only to those files.
+Open **Changes** and choose a time range. 3SSH lists files by their last local modification time. Press Ctrl+F to filter the results. Start with `*.py *.js -test -backup` to list Python and JavaScript files outside all `test` and `backup` folders.
+
+### Filter files and folders
+
+Separate rules with spaces. Prefix a rule with `-` to exclude matches. If you include both file and folder patterns, a result must match at least one pattern from each group. Exclusions always win. Matching ignores case and accepts both slash styles.
+
+| Filter | What it does |
+| --- | --- |
+| `src static` | Includes both folder trees at any depth. |
+| `-test` | Excludes folders named `test` and their contents. Keeps `test2` and `latest`. |
+| `-test*` | Also excludes folders such as `test2` and `test_data`. |
+| `-static/js` | Excludes the folder under the local root, keeping `modules/static/js`. |
+| `*.js static -vendor -lib` | Includes JavaScript files under `static` and skips `vendor` and `lib` trees. |
+| `-"old backup"` | Excludes a folder whose name contains a space. |
+| `file:README` | Matches a file without an extension. |
+| `dir:build.v2` | Matches a folder with a dot in its name. |
+| `text:login` | Restores the earlier substring search anywhere in the relative path. |
+
+Plain words and names such as `.git` match entire folder names. Use `*` for all filenames, `*.*` for names containing a dot, or `file:new*` for filenames starting with `new`. A wildcard in a path stays within one folder name. The shortcut `-*/temp/*` works like `-temp`.
+
+3SSH remembers the last valid filter for each site and local root. An unmatched quote hides the results until you correct it. Choose **×** to clear the filter. 3SSH rescans skipped folders as needed, keeping the same starting time.
+
+### Check destinations and confirm
+
+1. Select files again whenever the filter changes. **Select all** and **Invert selection** at the bottom left apply to all matching files, including rows outside the window.
+2. Choose **Upload selected…**. 3SSH checks only the selected results against the remote root and shows the completed count, total, failures and elapsed time. **Cancel** keeps your selection. Switching sites stops the check. If any checks fail, review the paths and errors and choose **Retry failed items** or cancel.
+3. The preview opens after all checks succeed. Every file starts checked. Click a row to review its source and destination. Use its checkbox to include or exclude the file. **Select all** and **Invert selection** at the bottom left apply to the current preview list. The file count, total size and conflict count update as you make changes.
+4. Choose **Compare contents** to see only differences. For same-size files, 3SSH reads the remote file over SFTP to compare SHA-256 hashes. Inverting the selection here leaves hidden files unchanged. **Show all** brings back the full list with your choices intact.
+5. Review any conflicts and confirm. Only checked files in the current list go into the queue. Overwrite and skip decisions apply only to those files.
+
+To adjust the query limit, open the site's **Connection** settings and set **Parallel remote comparisons** to 1, 2, 4, 8 or 16. The default is 8. 3SSH currently uses up to 4 SFTP connections for these checks. Try 1 or 2 if the server limits connections. Reopen the site to apply the change. Parallel uploads have their own setting.
 
 ## Work across tabs
 
