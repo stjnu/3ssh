@@ -1,4 +1,4 @@
-# 3SSH 0.1.5 · Build 48
+# 3SSH 0.1.6 · Build 49
 
 ## First connection
 
@@ -49,12 +49,16 @@ Plain words and names such as `.git` match entire folder names. Use `*` for all 
 ### Check destinations and confirm
 
 1. Select files again whenever the filter changes. **Select all** and **Invert selection** at the bottom left apply to all matching files, including rows outside the window.
-2. Choose **Upload selected…**. 3SSH checks only the selected results against the remote root and shows the completed count, total, failures and elapsed time. **Cancel** keeps your selection. Switching sites stops the check. If any checks fail, review the paths and errors and choose **Retry failed items** or cancel.
-3. The preview opens after all checks succeed. Every file starts checked. Click a row to review its source and destination. Use its checkbox to include or exclude the file. **Select all** and **Invert selection** at the bottom left apply to the current preview list. The file count, total size and conflict count update as you make changes.
+2. Choose **Upload selected…**. 3SSH checks the selected files against the remote root and shows progress, failures and elapsed time. For example, **4/14** means 4 of 14 files have been checked. You can switch sites, minimize 3SSH or use another app while the checks run. If any checks fail, return to the original site to see the paths and errors and choose **Retry failed items**. **Cancel** stops the check and keeps your local selection.
+3. Once all checks succeed, the upload preview opens when the original site is active. Every file starts checked. Click a row to review its source and destination. Use its checkbox to include or exclude the file. **Select all** and **Invert selection** at the bottom left apply to the current preview list. The file count, total size and conflict count update as you make changes.
 4. Choose **Compare contents** to see only differences. For same-size files, 3SSH reads the remote file over SFTP to compare SHA-256 hashes. Inverting the selection here leaves hidden files unchanged. **Show all** brings back the full list with your choices intact.
 5. Review any conflicts and confirm. Only checked files in the current list go into the queue. Overwrite and skip decisions apply only to those files.
 
-To adjust the query limit, open the site's **Connection** settings and set **Parallel remote comparisons** to 1, 2, 4, 8 or 16. The default is 8. 3SSH currently uses up to 4 SFTP connections for these checks. Try 1 or 2 if the server limits connections. Reopen the site to apply the change. Parallel uploads have their own setting.
+If a batch is waiting for confirmation, open **Transfer queue** at the bottom of the workspace. Choose **Review transfers** to inspect the list or **Cancel** next to it to discard the batch. Completed transfers can stay in the queue when you start your next upload.
+
+Under **Connection** for the site, set **Parallel remote comparisons** to 1, 2, 4, 8 or 16. Reopen the site to apply the change. The default is 8. Choosing 8 or 16 allows up to that many simultaneous SFTP connections for checks. Files in one folder can share a directory listing, so 3SSH may use fewer connections. Try 1 or 2 if your server limits connections. Parallel uploads have their own setting.
+
+When you select a small batch across folders, 3SSH checks the selected paths in parallel. This can reduce the wait for an upload preview, especially in large folders.
 
 ## Work across tabs
 

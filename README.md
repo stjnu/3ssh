@@ -10,9 +10,9 @@ Keep your local folder, remote files and SSH terminals side by side. Each site h
 
 ## Download for Windows 11 x64
 
-[**Full edition · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.5/3SSH-0.1.5-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.5/3SSH-0.1.5-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.5/SHA256SUMS.txt)
+[**Full edition · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.6/3SSH-0.1.6-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.6/3SSH-0.1.6-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.6/SHA256SUMS.txt)
 
-**v0.1.5 · Build 48** includes the .NET desktop runtime in the Full edition. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
+**v0.1.6 · Build 49** includes the .NET desktop runtime in the Full edition. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
 
 [Set up your first site](docs/en/README.md) · [Release notes](CHANGELOG.md)
 
@@ -20,7 +20,7 @@ Keep your local folder, remote files and SSH terminals side by side. Each site h
 
 For a quick transfer, open the destination in the remote pane. For repeat deployments, set the local and remote roots and open **Changes**. Enter `*.py *.js -test -backup` to find Python and JavaScript files outside the `test` and `backup` folders.
 
-Select files and choose **Upload selected…**. 3SSH checks remote destinations in parallel. You can cancel or retry failed checks. Review paths and conflicts in the preview. Only checked files in the current list enter the queue when you confirm.
+Select files and choose **Upload selected…**. You can switch apps or sites while 3SSH checks remote destinations in parallel. Return to the original site to review the file list or retry failed checks. Only checked files in the current list enter the queue when you confirm.
 
 ![Incremental file selection](images/incremental-en.webp)
 

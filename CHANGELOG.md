@@ -1,5 +1,21 @@
 # 3SSH releases
 
+## [0.1.6](https://github.com/stjnu/3ssh/releases/tag/v0.1.6) · Build 49 · 2027-01-01
+
+### English
+
+- Remote checks for incremental uploads continue when you switch apps, minimize 3SSH or switch sites. Return to the original site to see the upload preview when it’s ready or retry failed checks.
+- In **Transfer queue**, choose **Review transfers** to inspect a pending batch or **Cancel** to discard it. Once you confirm, only checked files enter the queue.
+- 3SSH now honors the site’s **Parallel remote comparisons** setting. Choosing 8 or 16 allows up to that many simultaneous SFTP connections. The default is 8. Upload concurrency remains a separate setting.
+- For small batches across multiple folders, 3SSH checks selected paths in parallel. This can save time in large folders. Results depend on folder size, available connections and server limits.
+
+### 简体中文
+
+- 增量上传时，切换应用、最小化窗口或切换站点，远程比较都会继续。回到原站点后，3SSH 会显示准备好的上传预览或提示你重试失败项。
+- 在「传输队列」中点「查看待确认传输」可核对清单，点旁边的「取消」可放弃本批。只有确认后，勾选的文件才会入队。
+- 「远程比较并发数」现在按站点设置生效。选择 8 或 16 时，最多可同时使用相应数量的 SFTP 连接。默认上限为 8，上传并发数仍单独设置。
+- 从多个目录选取少量文件时，3SSH 会优先并行检查选中的路径，在大目录中可减少等待。实际耗时取决于目录大小、连接状态和服务器限制。
+
 ## [0.1.5](https://github.com/stjnu/3ssh/releases/tag/v0.1.5) · Build 48 · 2027-01-01
 
 ### English
