@@ -10,9 +10,9 @@
 
 ## 下载 Windows 11 x64 版
 
-[**完整版 · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.4/3SSH-0.1.4-win-x64-full.zip) · [精简版 · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.4/3SSH-0.1.4-win-x64-slim.zip) · [SHA-256 校验值](https://github.com/stjnu/3ssh/releases/download/v0.1.4/SHA256SUMS.txt)
+[**完整版 · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.5/3SSH-0.1.5-win-x64-full.zip) · [精简版 · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.5/3SSH-0.1.5-win-x64-slim.zip) · [SHA-256 校验值](https://github.com/stjnu/3ssh/releases/download/v0.1.5/SHA256SUMS.txt)
 
-**0.1.4 · Build 47**。首次使用推荐完整版，自带运行时。已安装 [.NET 10 桌面运行时 x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 的电脑可选精简版。两个版本功能相同，解压后运行 **3SSH.exe**。
+**0.1.5 · Build 48**。首次使用推荐完整版，自带运行时。已安装 [.NET 10 桌面运行时 x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0) 的电脑可选精简版。两个版本功能相同，解压后运行 **3SSH.exe**。
 
 [使用指南](docs/zh-CN/README.md) · [更新记录](CHANGELOG.md)
 
@@ -26,7 +26,7 @@
 
 ## 编辑文件，切回终端验证
 
-在站点内打开文本文件，检查编码和换行符，保存后切回同一站点的 Shell 验证结果。左键拖选文字，松开即复制，点右键粘贴。远端程序接管鼠标时，按住 Shift 再操作。
+在站点内打开文本文件，检查编码和换行符，保存后切回同一站点的 Shell 验证结果。要复制超过一屏的输出，按住左键拖到顶边或底边，停住即可继续滚动选取。移回中间可暂停滚动，松开即复制，点右键粘贴。远端程序接管鼠标时，按住 Shift 再操作。
 
 ![内置编辑器](images/editor-zh-cn.webp)
 

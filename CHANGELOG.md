@@ -1,5 +1,15 @@
 # 3SSH releases
 
+## [0.1.5](https://github.com/stjnu/3ssh/releases/tag/v0.1.5) · Build 48 · 2027-01-01
+
+### English
+
+- Fixed an issue that stopped text selection at the edge of the shell. Hold the left mouse button and drag to the top or bottom edge. Keep the pointer there to scroll and extend the selection. Move back toward the center to pause, then release to copy. If a remote program handles the mouse, hold Shift while dragging.
+
+### 简体中文
+
+- 修复了 Shell 拖选到边缘时无法继续滚动的问题。按住左键拖到顶边或底边，停住即可跨屏选取。移回中间可暂停滚动，松开左键会复制整个选区。远端程序接管鼠标时，请按住 Shift 再拖选。
+
 ## [0.1.4](https://github.com/stjnu/3ssh/releases/tag/v0.1.4) · Build 47
 
 ### English

@@ -1,4 +1,4 @@
-# 3SSH 0.1.4 · Build 47
+# 3SSH 0.1.5 · Build 48
 
 ## First connection
 
@@ -62,7 +62,7 @@ Open another shell for a second command. Changing the shell directory leaves bot
 
 ## Copy, paste and edit in the shell
 
-- Drag over text with the left mouse button and release to copy. Right-click to paste. If Vim or another program handles the mouse, hold Shift while dragging or right-clicking.
+- Hold the left mouse button and drag over text. For longer output, keep the pointer at the top or bottom edge of the shell to scroll and extend the selection. Move back toward the center to pause. Release the button to copy the entire selection. Right-click to paste. If Vim or another program handles the mouse, hold Shift while dragging or right-clicking.
 - Copy with Ctrl+Insert or Ctrl+Shift+C. Paste with Shift+Insert or Ctrl+Shift+V. Ctrl+C still goes to the remote program. Review the confirmation prompt before pasting line breaks or control characters other than tabs.
 - Pressing Enter immediately after selecting text leaves the command line untouched. Press Enter again to send it.
 - In Vim, press `i` to enter Insert mode before pasting code. If Vim requests bracketed paste, 3SSH marks the start and end of the text so Vim can preserve its indentation. On older versions, try `:set paste` in Normal mode, press `i` and paste, then press Esc and run `:set nopaste`.

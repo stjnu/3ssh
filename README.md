@@ -10,9 +10,9 @@ Keep your local folder, remote files and SSH terminals side by side. Each site h
 
 ## Download for Windows 11 x64
 
-[**Full edition · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.4/3SSH-0.1.4-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.4/3SSH-0.1.4-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.4/SHA256SUMS.txt)
+[**Full edition · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.5/3SSH-0.1.5-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.5/3SSH-0.1.5-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.5/SHA256SUMS.txt)
 
-**v0.1.4 · Build 47** includes the .NET desktop runtime in the Full edition. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
+**v0.1.5 · Build 48** includes the .NET desktop runtime in the Full edition. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
 
 [Set up your first site](docs/en/README.md) · [Release notes](CHANGELOG.md)
 
@@ -26,7 +26,7 @@ Select files and choose **Upload selected…**. 3SSH checks remote destinations 
 
 ## Edit and check your work
 
-Open text files in a site tab. Check the encoding and line endings, save your changes and switch to a shell to inspect the result. Drag to copy text in the shell and right-click to paste. Hold Shift for these actions when a remote program handles mouse clicks. Other sessions keep running in the background.
+Open text files in a site tab. Check the encoding and line endings, save your changes and switch to a shell to inspect the result. To copy more than one screen of output, drag to the top or bottom edge and hold to keep scrolling. Move back toward the center to pause. Release to copy and right-click to paste. Hold Shift for these actions when a remote program handles mouse clicks. Other sessions keep running in the background.
 
 ![Built-in text editor](images/editor-en.webp)
 
