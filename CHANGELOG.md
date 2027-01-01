@@ -1,5 +1,17 @@
 # 3SSH releases
 
+## [0.1.7](https://github.com/stjnu/3ssh/releases/tag/v0.1.7) · Build 50 · 2027-01-02
+
+### English
+
+- In the upload preview for **Folders** or **Changes**, **Compare contents** now uses the site’s **Parallel remote comparisons** setting. The default is 8, so 3SSH can compare up to eight files at once. **Parallel uploads** is a separate setting. Review the differences and confirm before uploading.
+- Open **Sites** to see the version and build number in the upper-right corner of the **New site** or **Edit site** form. Hover over the version to see the processor architecture.
+
+### 简体中文
+
+- 「目录模式」和「增量模式」的上传预览中，「比较内容，仅传差异」现在按站点的「远程比较并发数」并行比较文件。默认最多同时比较 8 个文件，与「并发上传数」无关。核对差异并确认后才会上传。
+- 打开「站点管理」，在「新建站点」或「编辑站点」表单右上角即可查看版本和构建号。鼠标悬停在版本号上还可查看处理器架构。
+
 ## [0.1.6](https://github.com/stjnu/3ssh/releases/tag/v0.1.6) · Build 49 · 2027-01-01
 
 ### English

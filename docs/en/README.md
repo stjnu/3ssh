@@ -1,4 +1,4 @@
-# 3SSH 0.1.6 · Build 49
+# 3SSH 0.1.7 · Build 50
 
 ## First connection
 
@@ -9,6 +9,8 @@
 3. Under **Paths & deployment**, set **Remote folder** to the initial SFTP folder or leave it blank to use the SFTP home folder. Save and connect. Compare the SHA256 host fingerprint with the server administrator through a trusted channel before accepting it. Stop if it changes unexpectedly.
 
 The **Connecting** dialog shows the site, address and progress while 3SSH connects to SFTP and reads the remote folder. Choose **Cancel** to return to your sites. If the connection fails, check the error and retry in the same dialog. On success, the workspace opens. When you reopen a site, 3SSH tries the last folder first and falls back to the initial folder if needed.
+
+In **Sites**, look in the upper-right corner of the **New site** or **Edit site** form for the version and build number, such as `v0.1.7 #50`. You can also find them on the workspace status bar. Hover over the version to see the processor architecture.
 
 ![Site configuration](../../images/connect-en.webp)
 
@@ -51,12 +53,12 @@ Plain words and names such as `.git` match entire folder names. Use `*` for all 
 1. Select files again whenever the filter changes. **Select all** and **Invert selection** at the bottom left apply to all matching files, including rows outside the window.
 2. Choose **Upload selected…**. 3SSH checks the selected files against the remote root and shows progress, failures and elapsed time. For example, **4/14** means 4 of 14 files have been checked. You can switch sites, minimize 3SSH or use another app while the checks run. If any checks fail, return to the original site to see the paths and errors and choose **Retry failed items**. **Cancel** stops the check and keeps your local selection.
 3. Once all checks succeed, the upload preview opens when the original site is active. Every file starts checked. Click a row to review its source and destination. Use its checkbox to include or exclude the file. **Select all** and **Invert selection** at the bottom left apply to the current preview list. The file count, total size and conflict count update as you make changes.
-4. Choose **Compare contents** to see only differences. For same-size files, 3SSH reads the remote file over SFTP to compare SHA-256 hashes. Inverting the selection here leaves hidden files unchanged. **Show all** brings back the full list with your choices intact.
+4. Choose **Compare contents** to see only differences. In both **Folders** and **Changes**, 3SSH reads each same-size remote file over SFTP and compares SHA-256 hashes locally. It checks the entire preview, including unchecked files. If you cancel or a comparison fails, the original list stays in place. Inverting the selection in the differences list leaves hidden files unchanged. **Show all** brings back the full list with your choices intact.
 5. Review any conflicts and confirm. Only checked files in the current list go into the queue. Overwrite and skip decisions apply only to those files.
 
 If a batch is waiting for confirmation, open **Transfer queue** at the bottom of the workspace. Choose **Review transfers** to inspect the list or **Cancel** next to it to discard the batch. Completed transfers can stay in the queue when you start your next upload.
 
-Under **Connection** for the site, set **Parallel remote comparisons** to 1, 2, 4, 8 or 16. Reopen the site to apply the change. The default is 8. Choosing 8 or 16 allows up to that many simultaneous SFTP connections for checks. Files in one folder can share a directory listing, so 3SSH may use fewer connections. Try 1 or 2 if your server limits connections. Parallel uploads have their own setting.
+Under **Connection** for the site, set **Parallel remote comparisons** to 1, 2, 4, 8 or 16. Reopen the site to apply the change. This limit applies to both the initial destination checks in **Changes** and **Compare contents** in either upload preview. The default is 8. For example, if six files have remote copies of the same size, 3SSH can compare all six at once with separate SFTP connections. Initial checks can share a folder listing, so they may use fewer connections. Try 1 or 2 if your server limits connections. **Parallel uploads** controls uploads separately.
 
 When you select a small batch across folders, 3SSH checks the selected paths in parallel. This can reduce the wait for an upload preview, especially in large folders.
 

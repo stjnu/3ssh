@@ -10,9 +10,9 @@ Keep your local folder, remote files and SSH terminals side by side. Each site h
 
 ## Download for Windows 11 x64
 
-[**Full edition · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.6/3SSH-0.1.6-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.6/3SSH-0.1.6-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.6/SHA256SUMS.txt)
+[**Full edition · 71.0 MiB**](https://github.com/stjnu/3ssh/releases/download/v0.1.7/3SSH-0.1.7-win-x64-full.zip) · [Slim edition · 4.5 MiB](https://github.com/stjnu/3ssh/releases/download/v0.1.7/3SSH-0.1.7-win-x64-slim.zip) · [Checksums](https://github.com/stjnu/3ssh/releases/download/v0.1.7/SHA256SUMS.txt)
 
-**v0.1.6 · Build 49** includes the .NET desktop runtime in the Full edition. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
+**v0.1.7 · Build 50** includes the .NET desktop runtime in the Full edition. Slim requires the [.NET 10 Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). Extract the ZIP and run **3SSH.exe**. Both editions include all features.
 
 [Set up your first site](docs/en/README.md) · [Release notes](CHANGELOG.md)
 
@@ -21,6 +21,8 @@ Keep your local folder, remote files and SSH terminals side by side. Each site h
 For a quick transfer, open the destination in the remote pane. For repeat deployments, set the local and remote roots and open **Changes**. Enter `*.py *.js -test -backup` to find Python and JavaScript files outside the `test` and `backup` folders.
 
 Select files and choose **Upload selected…**. You can switch apps or sites while 3SSH checks remote destinations in parallel. Return to the original site to review the file list or retry failed checks. Only checked files in the current list enter the queue when you confirm.
+
+In the upload preview, choose **Compare contents** to hide identical files. The site’s **Parallel remote comparisons** setting controls how many files 3SSH can compare at once. The default is 8.
 
 ![Incremental file selection](images/incremental-en.webp)
 
@@ -32,7 +34,7 @@ Open text files in a site tab. Check the encoding and line endings, save your ch
 
 ## Make the workspace yours
 
-Resize the panes, switch between light and dark themes or follow Windows. Choose from 28 interface languages in Settings.
+Resize the panes, switch between light and dark themes or follow Windows. Choose from 28 interface languages in Settings. To check your version and build number, open **Sites** and look at the top right of the site form.
 
 ![Dark theme](images/dark-en.webp)
 
